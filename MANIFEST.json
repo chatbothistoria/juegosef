@@ -1,0 +1,27 @@
+{
+  "nombre": "EduJuegos EF Streamlit",
+  "fecha": "2026-05-04",
+  "nota": "El archivo EduJuegos.html se copia sin modificar. Streamlit solo lo incrusta.",
+  "archivos": {
+    "app.py": {
+      "bytes": 1259,
+      "sha256": "3ba604a519daa346f50ac74df85bb9f8791522fa24391e2fa68eb83d532d63e3"
+    },
+    "EduJuegos.html": {
+      "bytes": 7853425,
+      "sha256": "e02b0a81f0e4132cb655598664b1c5b9a2946e07b7d65c1bbec1cd9bc60db940"
+    },
+    "requirements.txt": {
+      "bytes": 16,
+      "sha256": "98fdc7c66c6adf98b745b1ef5072f4980ef04465936a104f8ddf4340e957a27e"
+    },
+    "README_STREAMLIT.md": {
+      "bytes": 1502,
+      "sha256": "682b5f5a4038392c04b198ef9a39882296951efadb39d62e59b2955f68b4ab8f"
+    },
+    ".streamlit/config.toml": {
+      "bytes": 93,
+      "sha256": "283ebfda091909c387abe4d1902a10c656cdea67e34e3487f84655f89fe1e450"
+    }
+  }
+}
